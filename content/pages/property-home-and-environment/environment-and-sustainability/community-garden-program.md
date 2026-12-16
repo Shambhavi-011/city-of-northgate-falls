@@ -3,14 +3,14 @@ title: Community Garden Program
 description: >-
   Community gardens bring people together to grow fruits, vegetables, herbs, and
   flowers on shared city-owned land. These gardens encourage healthy eating…
-updated: '2026-06-17'
+updated: '2026-12-16T10:53:56Z'
 ---
 
 Community gardens bring people together to grow fruits, vegetables, herbs, and flowers on shared city-owned land. These gardens encourage healthy eating, physical activity, and stronger community connections.  You can grow for yourself or donate to others. Let’s grow together!
 
 ## Start a community garden
 
-If you're part of a community group or organization in Northgate Falls, you can apply to create a community garden on municipal land. The City’s Environmental Action Committee reviews applications year-round. If approved, City staff will help you get started and ensure your garden is set up for success.
+If you're part of a community group or organization in Northgate Falls, you can apply to create a community garden on municipal land. The City’s Environmental Action Committee reviews applications each spring. If approved, City staff will help you get started and ensure your garden is set up for success.
 
 **There is currently a community garden established at:**
 
@@ -25,6 +25,14 @@ If you're part of a community group or organization in Northgate Falls, you can 
 - Weaver Park, 413 Willow Street
 - Westfield Park, 783 Juniper Avenue
 
+## 2027 growing season
+
+Key dates for new and returning community gardens:
+
+- **March 31, 2027:** Application deadline
+- **May 8, 2027:** Gardens open for planting
+- **October 30, 2027:** Plots must be cleared for winter
+
 ## How to apply
 
 Before applying, review the [Community Garden Program Policy](/city-government/by-laws-and-policies/policy-directory/) to understand the responsibilities, including:
@@ -34,7 +42,7 @@ Before applying, review the [Community Garden Program Policy](/city-government/b
 - Maintenance costs and records
 - Recruiting and managing volunteers
 
-Interested community organizations can apply at any time.
+Applications for the 2027 growing season are open until March 31, 2027. Applications received after that date will be considered for the 2028 season.
 
 Apply for a community garden
 
