@@ -1,0 +1,47 @@
+{
+  "name": "northgate-falls",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static fictional municipal website used as a target for crawler testing.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "npm run content:sync && next dev",
+    "build": "npm run content:sync && next build && tsx scripts/postbuild.ts",
+    "start": "tsx scripts/serve.ts",
+    "page:new": "tsx scripts/new-page.ts",
+    "content:sync": "tsx scripts/sync-content.ts",
+    "scrape:fetch": "tsx scripts/scrape-fetch.ts",
+    "scrape:convert": "tsx scripts/scrape-convert.ts",
+    "typecheck": "tsc --noEmit",
+    "verify": "tsx scripts/verify.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/public-sans": "^5.3.1",
+    "gray-matter": "^4.0.3",
+    "js-yaml": "^5.6.0",
+    "marked": "^18.4.2",
+    "next": "^16.5.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/turndown": "^5.0.6",
+    "cheerio": "^1.2.0",
+    "pdf-lib": "^1.17.1",
+    "postcss": "^8.5.35",
+    "robots-parser": "^3.1.2",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.16",
+    "turndown": "^7.2.5",
+    "turndown-plugin-gfm": "^1.0.2",
+    "typescript": "^7.0.2"
+  }
+}

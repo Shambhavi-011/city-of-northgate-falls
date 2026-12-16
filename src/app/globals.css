@@ -1,0 +1,41 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Public Sans Variable', system-ui, sans-serif;
+  --color-ink: #17242e;
+  --color-muted: #50616d;
+  --color-line: #d5dee3;
+  --color-mist: #eff4f5;
+  --color-river: #0d5c75;
+  --color-river-dark: #0a3d50;
+  --color-signal: #f2b632;
+}
+
+@layer base {
+  body { @apply bg-white font-sans text-ink antialiased; }
+  :focus-visible { outline: 3px solid var(--color-signal); outline-offset: 2px; }
+}
+
+@layer components {
+  .shell { @apply mx-auto w-full max-w-6xl px-4 sm:px-6; }
+  .page-title { @apply max-w-3xl text-3xl font-bold text-balance text-river-dark sm:text-4xl; }
+  .section-title { @apply text-2xl font-bold text-river-dark; }
+  .link { @apply text-river hover:underline; }
+
+  .prose { @apply max-w-[70ch] leading-relaxed; }
+  .prose > * + * { @apply mt-4; }
+  .prose h2 { @apply mt-10 text-2xl font-bold text-river-dark text-balance; }
+  .prose h3 { @apply mt-7 text-lg font-bold text-river-dark text-balance; }
+  .prose :is(h4, h5, h6) { @apply mt-5 font-bold; }
+  .prose a { @apply text-river underline underline-offset-2 hover:text-river-dark hover:decoration-2; }
+  .prose ul { @apply list-disc pl-6; }
+  .prose ol { @apply list-decimal pl-6; }
+  .prose li + li { @apply mt-1.5; }
+  .prose li > :is(ul, ol) { @apply mt-1.5; }
+  .prose blockquote { @apply border-l-4 border-line pl-4 text-muted; }
+  .prose :is(p, li) { overflow-wrap: anywhere; }
+  .table-scroll { @apply overflow-x-auto; }
+  .prose table { @apply w-full border-collapse text-sm; }
+  .prose :is(th, td) { @apply border border-line px-3 py-2 text-left align-top; }
+  .prose th { @apply bg-mist font-semibold; }
+}
